@@ -1,2 +1,2 @@
 # demo_repo
-this is a demo repo.
+This is a demo repo.
